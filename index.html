@@ -8,19 +8,31 @@
 </head>
 <body>
   <main class="game">
-    <div class="board" id="board" aria-label="Tic-Tac-Toe board"></div>
-  </main>
-  <script src="script.js"></script>
-      <div class="board" id="board" aria-label="Tic-Tac-Toe board">
-      <button class="cell" type="button" data-index="0"></button>
-      <button class="cell" type="button" data-index="1"></button>
-      <button class="cell" type="button" data-index="2"></button>
-      <button class="cell" type="button" data-index="3"></button>
-      <button class="cell" type="button" data-index="4"></button>
-      <button class="cell" type="button" data-index="5"></button>
-      <button class="cell" type="button" data-index="6"></button>
-      <button class="cell" type="button" data-index="7"></button>
-      <button class="cell" type="button" data-index="8"></button>
+    <h1 class="title">XO</h1>
+    <p class="status" id="status" aria-live="polite">Player X's turn</p>
+
+    <div class="scoreboard" aria-live="polite">
+      <span class="score">X <b id="score-x">0</b></span>
+      <span class="score">Draws <b id="score-d">0</b></span>
+      <span class="score">O <b id="score-o">0</b></span>
     </div>
+
+    <div class="board" id="board" aria-label="Tic-Tac-Toe board">
+      <button class="cell" type="button" data-index="0" aria-label="Cell 1"></button>
+      <button class="cell" type="button" data-index="1" aria-label="Cell 2"></button>
+      <button class="cell" type="button" data-index="2" aria-label="Cell 3"></button>
+      <button class="cell" type="button" data-index="3" aria-label="Cell 4"></button>
+      <button class="cell" type="button" data-index="4" aria-label="Cell 5"></button>
+      <button class="cell" type="button" data-index="5" aria-label="Cell 6"></button>
+      <button class="cell" type="button" data-index="6" aria-label="Cell 7"></button>
+      <button class="cell" type="button" data-index="7" aria-label="Cell 8"></button>
+      <button class="cell" type="button" data-index="8" aria-label="Cell 9"></button>
+    </div>
+
+    <button class="restart" id="restart" type="button">Restart Game</button>
+    <button class="reset-scores" id="reset-scores" type="button">Reset Scores</button>
+  </main>
+
+  <script src="script.js"></script>
 </body>
-</html><!-- Scoreboard markup -->
+</html>
