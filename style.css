@@ -2,3 +2,9 @@
 :root { --bg: #0f172a; --panel: #1e293b; --line: #334155; --text: #e2e8f0; --x: #38bdf8; --o: #f472b6; --win: #22c55e; --radius: 14px; }
 body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; font-family: system-ui, sans-serif; color: var(--text); background: radial-gradient(circle at top, #1e293b, var(--bg) 60%); }
 .game { width: min(92vw, 380px); display: grid; gap: 18px; justify-items: center; background: var(--panel); padding: 26px; border-radius: var(--radius); box-shadow: 0 20px 45px rgba(0,0,0,.45); }
+.board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; width: 100%; aspect-ratio: 1 / 1; }
+.cell { display: grid; place-items: center; font: inherit; font-size: clamp(2rem, 12vw, 3rem); font-weight: 700; color: var(--text); background: var(--bg); border: 2px solid var(--line); border-radius: 12px; cursor: pointer; transition: background .15s ease, transform .1s ease, border-color .15s ease; }
+.cell:hover:not(:disabled) { background: #172033; border-color: #64748b; transform: translateY(-2px); }
+.cell:active:not(:disabled) { transform: translateY(0) scale(.97); }
+.cell.x { color: var(--x); text-shadow: 0 0 18px rgba(56, 189, 248, .55); }
+.cell.o { color: var(--o); text-shadow: 0 0 18px rgba(244, 114, 182, .55); }
