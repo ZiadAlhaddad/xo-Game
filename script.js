@@ -39,4 +39,4 @@ function restart() {
   render();
 }
 document.getElementById('restart').addEventListener('click', restart);
-restart();
+restart();// Scoreboard logic placeholder
