@@ -12,4 +12,20 @@ function render() {
     cell.classList.toggle('o', board[i] === 'O');
     cell.disabled = gameOver || board[i] !== '';
   });
+}function switchTurn() {
+  currentPlayer = currentPlayer === 'X' ? 'O' : 'X';
 }
+
+function handleMove(index) {
+  if (gameOver || board[index] !== '') return;
+  board[index] = currentPlayer;
+  moves += 1;
+  render();
+  switchTurn();
+}
+
+boardEl.addEventListener('click', event => {
+  const cell = event.target.closest('.cell');
+  if (!cell) return;
+  handleMove(Number(cell.dataset.index));
+});
